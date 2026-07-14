@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Day with SDN Kebonagung 1</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    .font-heading { font-family: 'Playfair Display', Georgia, serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .anim-fade { animation: fadeUp 0.7s ease both; }
+    .anim-fade-d1 { animation: fadeUp 0.7s ease 0.1s both; }
+    .anim-fade-d2 { animation: fadeUp 0.7s ease 0.2s both; }
+    .anim-fade-d3 { animation: fadeUp 0.7s ease 0.3s both; }
+    .anim-fade-d4 { animation: fadeUp 0.7s ease 0.4s both; }
+    .anim-scale { animation: scaleIn 0.6s ease 0.2s both; }
+
+    .quote-block {
+      position: relative;
+      padding-left: 24px;
+    }
+    .quote-block::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      border-radius: 2px;
+    }
+
+    .hero-pattern {
+      background-image:
+        radial-gradient(circle at 20% 50%, rgba(255,200,50,0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255,100,50,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 50% 80%, rgba(50,150,255,0.08) 0%, transparent 50%);
+    }
+
+    .photo-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .photo-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body">
+  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #FFF8F0;"><!-- Hero Section -->
+   <header class="hero-pattern relative overflow-hidden" style="background-color: #1a1a2e;">
+    <div class="max-w-4xl mx-auto px-6 pt-10 pb-14 relative z-10">
+     <div class="anim-fade flex items-center gap-2 mb-6"><span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest" style="background-color: #F59E0B; color: #1a1a2e;">Berita Sekolah</span> <span class="text-sm" style="color: #94a3b8;"> <i data-lucide="calendar" style="width:14px;height:14px;display:inline;vertical-align:-2px;"></i> 25 April 2026 </span>
+     </div>
+     <h1 id="el-headline" class="font-heading text-3xl sm:text-4xl md:text-5xl font-900 leading-tight mb-4 anim-fade-d1" style="color: #FFFFFF;">Serunya Belajar di "One Day with SDN Kebonagung I": Dari Cinema 3D Hingga Tangkap Ikan</h1>
+     <p id="el-subheadline" class="text-lg sm:text-xl anim-fade-d2" style="color: #cbd5e1;">Tawa riang dan semangat anak-anak pecah di halaman sekolah dalam ajang pengenalan yang penuh kreativitas</p>
+     <div class="mt-6 flex items-center gap-3 anim-fade-d3">
+      <img src="arskasa.png" width="30" height="30">
+      <div>
+       <p id="el-author" class="text-sm font-semibold" style="color: #FFFFFF;">Tim Redaksi SDN Kebonagung 1</p>
+       <p class="text-xs" style="color: #94a3b8;">Sukodono, Sidoarjo</p>
+      </div>
+     </div>
+    </div>
+    <svg class="absolute bottom-0 left-0 w-full" viewbox="0 0 1440 60" fill="none" preserveaspectratio="none" style="height:40px;"><path d="M0 60V20C240 0 480 40 720 30C960 20 1200 0 1440 20V60H0Z" fill="#FFF8F0" />
+    </svg>
+   </header><!-- Main Content -->
+   <main class="max-w-4xl mx-auto px-6 py-10"><!-- Lead Paragraph -->
+    <div class="anim-fade-d3 mb-10">
+     <p class="text-lg leading-relaxed" style="color: #334155;"><span class="font-heading font-bold text-2xl" style="color: #1a1a2e;">T</span>awa riang dan semangat anak-anak pecah di halaman SDN Kebonagung I Sukodono, Sabtu (24 April 2026) pagi. Sekolah ini menggelar <strong>"One Day with SDN Kebonagung I"</strong>, sebuah ajang pengenalan sekolah yang dikemas penuh kreativitas dan inovasi pendidikan.</p>
+    </div><!-- Main Story Section -->
+    <section class="mb-12 space-y-5">
+      <img src="one1.jpeg" alt="" srcset="">
+     <p class="text-base leading-relaxed" style="color: #334155;">Sejak pukul 07.15 WIB, para tamu disambut hangat dalam sesi registrasi. Semangat peserta langsung dibangun melalui <strong>senam bersama</strong> dengan siswa-siswi SDN Kebonagung 1. Keakraban yang sesungguhnya terbangun lewat <strong>"Dinamika Kelompok"</strong> sebelum acara dibuka resmi oleh Ibu Kepala Sekolah. Penampilan siswa-siswa ekstrakurikuler pun sukses memukau seluruh undangan dengan pertunjukan yang penuh kreativitas dan semangat.</p>
+     <p class="text-base leading-relaxed" style="color: #334155;">Bukan sekadar tur sekolah biasa, para tamu diajak melihat langsung proses <strong>Kegiatan Belajar Mengajar (KBM)</strong> di berbagai kelas untuk merasakan atmosfer belajar yang sesungguhnya. Mereka dapat menyaksikan bagaimana guru-guru SDN Kebonagung 1 menciptakan lingkungan pembelajaran yang kondusif, interaktif, dan penuh inovasi bagi siswa-siswinya setiap hari.</p>
+     <p class="text-base leading-relaxed font-semibold" style="color: #1a1a2e;">Namun yang paling dinanti oleh semua peserta adalah sesi <strong>"Menuju Pos Masing-masing"</strong>. Sekolah telah merancang empat pos kegiatan yang seru dan edukatif untuk memberikan pengalaman belajar yang berkesan:</p>
+     <div class="grid sm:grid-cols-2 gap-4 my-6">
+      <div class="rounded-xl p-5" style="background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+       <h3 class="font-heading font-bold mb-2 text-lg" style="color: #1a1a2e;"><img src="one game.jpeg" width="50" height="50"> Fun Games</h3>
+       <p class="text-sm leading-relaxed" style="color: #64748b;">Permainan yang dirancang untuk mengasah kekompakan tim dan meningkatkan kolaborasi antar peserta dalam suasana yang menyenangkan penuh tawa.</p>
+      </div>
+      <div class="rounded-xl p-5" style="background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+       <h3 class="font-heading font-bold mb-2 text-lg" style="color: #1a1a2e;"><img src="one cinema.jpeg" width="100" height="100"> Cinema 3D</h3>
+       <p class="text-sm leading-relaxed" style="color: #64748b;">Pengalaman sinematik yang mengedukasi, memberikan hiburan visual sambil menyampaikan pesan pembelajaran yang bermakna bagi anak-anak.</p>
+      </div>
+      <div class="rounded-xl p-5" style="background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+       <h3 class="font-heading font-bold mb-2 text-lg" style="color: #1a1a2e;"><img src="one craft.jpeg" width="100" height="100"> Craft</h3>
+       <p class="text-sm leading-relaxed" style="color: #64748b;">Kegiatan seni dan kerajinan yang melatih kreativitas serta keterampilan motorik halus setiap peserta melalui ekspresi artistik.</p>
+      </div>
+      <div class="rounded-xl p-5" style="background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+       <h3 class="font-heading font-bold mb-2 text-lg" style="color: #1a1a2e;"><img src="onefish.jpeg" width="60" height="60"> Tangkap Ikan</h3>
+       <p class="text-sm leading-relaxed" style="color: #64748b;">Permainan yang menjadi favorit peserta, menggabungkan keseruan, tantangan, dan pembelajaran langsung di lapangan terbuka.</p>
+      </div>
+     </div>
+     <p class="text-base leading-relaxed" style="color: #334155;">Pengalaman di keempat pos ini menjadi highlight tersendiri bagi setiap peserta. Dari Fun Games, anak-anak bersemangat bermain sambil belajar tentang pentingnya kerjasama tim. Cinema 3D memberikan pengalaman audiovisual yang menarik dan edukatif khusus untuk usia mereka. Tidak ketinggalan, di pos Craft, para peserta dapat mengekspresikan kreativitas mereka melalui berbagai kegiatan seni dan kerajinan yang menarik. Dan tentu saja, pos Tangkap Ikan menjadi favorit yang paling ditunggu-tunggu, menciptakan suasana ceria dan penuh tawa di halaman sekolah.</p>
+     <img src="one parenting.jpeg" width="500" height="500">
+     <p class="text-base leading-relaxed" style="color: #334155;">Sementara itu, para orang tua dan wali siswa tidak kalah aktif. Mereka mengikuti sesi <strong>Parenting</strong> yang dipandu langsung oleh Ibu Kepala Sekolah. Dalam forum ini, orang tua mendapatkan kesempatan berharga untuk berdiskusi tentang perkembangan anak, berbagi pengalaman, dan memahami lebih dalam bagaimana SDN Kebonagung 1 berkomitmen dalam menciptakan ekosistem pembelajaran yang optimal dan berkelanjutan.</p>
+     <p class="text-base leading-relaxed" style="color: #334155;">Kesuksesan acara ini tidak lepas dari <strong>kekompakkan Bapak Ibu guru SDN Kebonagung 1</strong> yang bekerja dengan sepenuh hati dan dedikasi tinggi. Dukungan penuh dari <strong>Kepala Sekolah</strong> juga menjadi kunci utama terwujudnya event yang meriah dan terstruktur dengan baik. Tidak hanya itu, <strong>kerjasama yang solid dari berbagai lembaga TK</strong> yang hadir turut memeriahkan setiap kegiatan dan memberikan warna tersendiri dalam kesuksesan "One Day with SDN Kebonagung I" ini.</p>
+     <img src="unesaplp.jpeg" alt="" srcset="">
+     <p class="text-base leading-relaxed" style="color: #334155;">Apresiasi yang tinggi juga layak diberikan kepada <strong>kakak-kakak mahasiswa UNESA yang melaksanakan PLP (Praktik Latihan Profesi)</strong>. Mereka ikut andil dan memberikan kontribusi nyata dalam mensukseskan kegiatan hari ini. Dari persiapan hingga pelaksanaan, kehadiran dan partisipan aktif mereka menambah profesionalisme dan energi positif dalam setiap sudut acara, menunjukkan komitmen bersama untuk memberikan pengalaman terbaik bagi seluruh peserta.</p><!-- Quote -->
+     <div class="quote-block rounded-r-xl p-6 mb-6 mt-8" style="background-color: #FFFFFF; box-shadow: 0 2px 12px rgba(0,0,0,0.05);">
+      <div style="position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:2px;background-color:#F59E0B;"></div><i data-lucide="quote" style="width:28px;height:28px;color:#F59E0B;margin-bottom:8px;display:block;"></i>
+      <p class="font-heading text-lg italic leading-relaxed mb-3" style="color: #1a1a2e;">"One Day with ini menjadi bukti komitmen SDN Kebonagung I dalam menciptakan ekosistem belajar yang aktif, kreatif, dan menyenangkan."</p>
+      <p class="text-sm font-semibold" style="color: #64748b;">— SDN Kebonagung I Sukodono</p>
+      <p class="text-xs" style="color: #94a3b8;">Komitmen untuk Pembelajaran Berkelanjutan</p>
+     </div>
+    </section><!-- Closing -->
+    <section class="mb-10">
+     <div class="rounded-2xl p-6 sm:p-8" style="background: linear-gradient(135deg, #1a1a2e 0%, #2d2b55 100%);">
+      <h2 class="font-heading text-xl font-bold mb-3" style="color: #F59E0B;">Kesan &amp; Komitmen</h2>
+      <p class="text-base leading-relaxed mb-4" style="color: #e2e8f0;">Kegiatan yang meriah berlangsung hingga pukul 10.00 WIB dan ditutup dengan pembagian hadiah kepada semua peserta sebagai apresiasi atas keikutsertaan mereka. Hadiah-hadiah menarik diberikan untuk mengenang pengalaman berharga yang telah mereka lalui bersama SDN Kebonagung 1.</p>
+      <p class="text-base leading-relaxed" style="color: #e2e8f0;"><strong id="el-closing" style="color: #F59E0B;">"One Day with" ini menjadi bukti komitmen SDN Kebonagung I dalam menciptakan ekosistem belajar yang aktif, kreatif, dan menyenangkan.</strong> Melalui kegiatan inovatif seperti ini, sekolah terus berinovasi dan berupaya keras untuk mendukung perkembangan optimal setiap peserta didik, baik dalam aspek akademik maupun karakter.</p>
+     </div>
+               <a href="index.html" class="text-sm md:text-base text-blue-700 drop-shadow-lg" style="text-shadow: 0 1px 6px rgba(0,0,0,0.3);">Kembali ke halaman utama --></p>
+
+    </section><!-- Footer -->
+    <footer class="text-center py-8 border-t" style="border-color: #E2E8F0;">
+     <p class="text-sm font-semibold" style="color: #1a1a2e;">SDN Kebonagung 1 Sukodono</p>
+     <p class="text-xs mt-1" style="color: #94a3b8;">Kecamatan Sukodono, Kabupaten Sidoarjo</p>
+     <div class="flex justify-center gap-4 mt-3"><span class="inline-flex items-center gap-1 text-xs" style="color: #64748b;"> <i data-lucide="map-pin" style="width:12px;height:12px;"></i> Sukodono </span> <span class="inline-flex items-center gap-1 text-xs" style="color: #64748b;"> <i data-lucide="calendar" style="width:12px;height:12px;"></i> 25 April 2026 </span>
+     </div>
+    </footer>
+   </main>
+  </div>
+  <script>
+    const defaultConfig = {
+      headline: 'Serunya Belajar di "One Day with SDN Kebonagung I": Dari Cinema 3D Hingga Tangkap Ikan',
+      subheadline: 'Tawa riang dan semangat anak-anak pecah di halaman sekolah dalam ajang pengenalan yang penuh kreativitas',
+      author_name: 'Tim Redaksi SDN Kebonagung 1',
+      opening_text: 'Tawa riang dan semangat anak-anak pecah di halaman SDN Kebonagung I Sukodono, Sabtu (24/4) pagi. Sekolah ini menggelar "One Day with SDN Kebonagung I", sebuah ajang pengenalan sekolah yang dikemas penuh kreativitas.',
+      closing_text: '"One Day with" ini menjadi bukti komitmen SDN Kebonagung I dalam menciptakan ekosistem belajar yang aktif, kreatif, dan menyenangkan.',
+      background_color: '#FFF8F0',
+      hero_color: '#1a1a2e',
+      text_color: '#334155',
+      accent_color: '#F59E0B',
+      card_color: '#FFFFFF',
+      font_family: 'Playfair Display',
+      font_size: 16
+    };
+
+    function applyConfig(config) {
+      const c = { ...defaultConfig, ...config };
+
+      document.getElementById('el-headline').textContent = c.headline;
+      document.getElementById('el-subheadline').textContent = c.subheadline;
+      document.getElementById('el-author').textContent = c.author_name;
+
+      const closingEl = document.getElementById('el-closing');
+      if (closingEl) closingEl.textContent = c.closing_text;
+
+      const wrapper = document.getElementById('app-wrapper');
+      wrapper.style.backgroundColor = c.background_color;
+
+      const header = document.querySelector('header');
+      header.style.backgroundColor = c.hero_color;
+
+      const wavePath = document.querySelector('header svg path');
+      if (wavePath) wavePath.setAttribute('fill', c.background_color);
+
+      document.querySelectorAll('.quote-block').forEach(el => {
+        const line = el.querySelector('div[style*="position:absolute"]');
+        if (line) line.style.backgroundColor = c.accent_color;
+      });
+
+      // Font
+      const customFont = c.font_family || defaultConfig.font_family;
+      const headingStack = `${customFont}, Georgia, serif`;
+      document.querySelectorAll('.font-heading').forEach(el => {
+        el.style.fontFamily = headingStack;
+      });
+
+      const baseSize = c.font_size || defaultConfig.font_size;
+      document.querySelectorAll('p.text-base').forEach(el => {
+        el.style.fontSize = `${baseSize}px`;
+      });
+      document.querySelectorAll('p.text-lg').forEach(el => {
+        el.style.fontSize = `${baseSize * 1.125}px`;
+      });
+
+      // Card colors
+      document.querySelectorAll('.photo-card, .rounded-xl').forEach(el => {
+        if (el.closest('section') && !el.closest('[style*="linear-gradient"]')) {
+          el.style.backgroundColor = c.card_color;
+        }
+      });
+
+      // Text colors
+      document.querySelectorAll('p.text-base, p.text-lg').forEach(el => {
+        if (!el.closest('header') && !el.closest('[style*="linear-gradient"]')) {
+          el.style.color = c.text_color;
+        }
+      });
+    }
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => { applyConfig(config); },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.card_color || defaultConfig.card_color, set: (v) => { config.card_color = v; window.elementSdk.setConfig({ card_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.accent_color || defaultConfig.accent_color, set: (v) => { config.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); } },
+          { get: () => config.hero_color || defaultConfig.hero_color, set: (v) => { config.hero_color = v; window.elementSdk.setConfig({ hero_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => config.font_family || defaultConfig.font_family,
+          set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
+        },
+        fontSizeable: {
+          get: () => config.font_size || defaultConfig.font_size,
+          set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
+        }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ['headline', config.headline || defaultConfig.headline],
+        ['subheadline', config.subheadline || defaultConfig.subheadline],
+        ['author_name', config.author_name || defaultConfig.author_name],
+        ['opening_text', config.opening_text || defaultConfig.opening_text],
+        ['closing_text', config.closing_text || defaultConfig.closing_text]
+      ])
+    });
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f1e51fd1329fe1c',t:'MTc3NzEzMDMwNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
